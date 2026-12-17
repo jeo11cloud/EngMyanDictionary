@@ -12,9 +12,10 @@ jobs:
       matrix:
         java: [8, 11, 17]
     steps:
-      - name: Checkout Version_5.2.0
+      - name: Checkout Version_5.2.0 from original repo
         uses: actions/checkout@v4
         with:
+          repository: soeminnminn/EngMyanDictionary
           ref: Version_5.2.0
 
       - name: Set up JDK
